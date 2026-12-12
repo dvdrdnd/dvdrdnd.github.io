@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://dvdrdnd.github.io/ceda/sitemap.xml
+Sitemap: https://dvdrdnd.github.io/articulado/sitemap.xml
